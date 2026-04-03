@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"lcd-ili9341\startup_stm32f103xe.o"
+"lcd-ili9341\main.o"
+"lcd-ili9341\stm32f1xx_it.o"
+"lcd-ili9341\stm32f1xx_hal_msp.o"
+"lcd-ili9341\ili9341.o"
+"lcd-ili9341\keypad.o"
+"lcd-ili9341\led7_74595.o"
+"lcd-ili9341\pluse.o"
+"lcd-ili9341\fonts.o"
+"lcd-ili9341\stm32f1xx_hal_gpio_ex.o"
+"lcd-ili9341\stm32f1xx_hal_spi.o"
+"lcd-ili9341\stm32f1xx_hal.o"
+"lcd-ili9341\stm32f1xx_hal_rcc.o"
+"lcd-ili9341\stm32f1xx_hal_rcc_ex.o"
+"lcd-ili9341\stm32f1xx_hal_gpio.o"
+"lcd-ili9341\stm32f1xx_hal_dma.o"
+"lcd-ili9341\stm32f1xx_hal_cortex.o"
+"lcd-ili9341\stm32f1xx_hal_pwr.o"
+"lcd-ili9341\stm32f1xx_hal_flash.o"
+"lcd-ili9341\stm32f1xx_hal_flash_ex.o"
+"lcd-ili9341\stm32f1xx_hal_exti.o"
+"lcd-ili9341\system_stm32f1xx.o"
+--strict --scatter "lcd-ili9341\lcd-ili9341.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "lcd-ili9341.map" -o lcd-ili9341\lcd-ili9341.axf

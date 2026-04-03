@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"spi-protocol\startup_stm32f103xe.o"
+"spi-protocol\main.o"
+"spi-protocol\stm32f1xx_it.o"
+"spi-protocol\stm32f1xx_hal_msp.o"
+"spi-protocol\stm32f1xx_hal_gpio_ex.o"
+"spi-protocol\stm32f1xx_hal_spi.o"
+"spi-protocol\stm32f1xx_hal.o"
+"spi-protocol\stm32f1xx_hal_rcc.o"
+"spi-protocol\stm32f1xx_hal_rcc_ex.o"
+"spi-protocol\stm32f1xx_hal_gpio.o"
+"spi-protocol\stm32f1xx_hal_dma.o"
+"spi-protocol\stm32f1xx_hal_cortex.o"
+"spi-protocol\stm32f1xx_hal_pwr.o"
+"spi-protocol\stm32f1xx_hal_flash.o"
+"spi-protocol\stm32f1xx_hal_flash_ex.o"
+"spi-protocol\stm32f1xx_hal_exti.o"
+"spi-protocol\stm32f1xx_hal_tim.o"
+"spi-protocol\stm32f1xx_hal_tim_ex.o"
+"spi-protocol\system_stm32f1xx.o"
+--strict --scatter "spi-protocol\spi-protocol.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "spi-protocol.map" -o spi-protocol\spi-protocol.axf

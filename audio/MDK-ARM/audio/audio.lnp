@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"audio\startup_stm32f103xe.o"
+"audio\si3000.o"
+"audio\main.o"
+"audio\stm32f1xx_it.o"
+"audio\stm32f1xx_hal_msp.o"
+"audio\stm32f1xx_hal_gpio_ex.o"
+"audio\stm32f1xx_hal_spi.o"
+"audio\stm32f1xx_hal.o"
+"audio\stm32f1xx_hal_rcc.o"
+"audio\stm32f1xx_hal_rcc_ex.o"
+"audio\stm32f1xx_hal_gpio.o"
+"audio\stm32f1xx_hal_dma.o"
+"audio\stm32f1xx_hal_cortex.o"
+"audio\stm32f1xx_hal_pwr.o"
+"audio\stm32f1xx_hal_flash.o"
+"audio\stm32f1xx_hal_flash_ex.o"
+"audio\stm32f1xx_hal_exti.o"
+"audio\system_stm32f1xx.o"
+--strict --scatter "audio\audio.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "audio.map" -o audio\audio.axf

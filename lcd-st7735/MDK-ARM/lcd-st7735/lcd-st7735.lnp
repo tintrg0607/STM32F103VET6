@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"lcd-st7735\startup_stm32f103xe.o"
+"lcd-st7735\main.o"
+"lcd-st7735\stm32f1xx_it.o"
+"lcd-st7735\stm32f1xx_hal_msp.o"
+"lcd-st7735\st7735.o"
+"lcd-st7735\stm32f1xx_hal_gpio_ex.o"
+"lcd-st7735\stm32f1xx_hal_spi.o"
+"lcd-st7735\stm32f1xx_hal.o"
+"lcd-st7735\stm32f1xx_hal_rcc.o"
+"lcd-st7735\stm32f1xx_hal_rcc_ex.o"
+"lcd-st7735\stm32f1xx_hal_gpio.o"
+"lcd-st7735\stm32f1xx_hal_dma.o"
+"lcd-st7735\stm32f1xx_hal_cortex.o"
+"lcd-st7735\stm32f1xx_hal_pwr.o"
+"lcd-st7735\stm32f1xx_hal_flash.o"
+"lcd-st7735\stm32f1xx_hal_flash_ex.o"
+"lcd-st7735\stm32f1xx_hal_exti.o"
+"lcd-st7735\system_stm32f1xx.o"
+--strict --scatter "lcd-st7735\lcd-st7735.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "lcd-st7735.map" -o lcd-st7735\lcd-st7735.axf
